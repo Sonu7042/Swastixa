@@ -122,6 +122,7 @@ function Home() {
   };
 
   return (
+    <>
     <section
       className="relative bg-[#f0f0f0] min-h-screen flex flex-col justify-start px-6 md:px-16 pt-8 z-10"
       style={{ position: "relative" }}
@@ -231,6 +232,292 @@ function Home() {
         <PlantLeaf />
       </div>
     </section>
+
+
+    <section>
+       <div style={{
+      minHeight: '50vh',
+      background: '#fafbfb',
+      position: 'relative',
+      fontFamily: '"Playfair Display",serif, Arial, sans-serif',
+      padding: '60px 0 0 0',
+      display: 'flex',
+      flexDirection: 'column'
+    }}>
+      <div style={{display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', maxWidth: '1100px', margin: '0 auto', minHeight: '500px'}}>
+        {/* Left Content */}
+        <div style={{flex: '1 1 60%', paddingRight: '30px'}}>
+          <div style={{display: 'flex', alignItems: 'center', marginBottom: 20}}>
+            {/* Icon */}
+            <svg width="22" height="16" viewBox="0 0 20 20" fill="none" style={{marginRight: 8}}>
+              <rect width="16" height="16" rx="3" fill="#42F6A0"/>
+            </svg>
+            <span style={{fontWeight: '600', fontSize: 18, color: '#2d2d2d'}}>Results</span>
+          </div>
+          <h1 style={{
+            fontSize: 54,
+            lineHeight: 1.05,
+            marginTop: 0,
+            marginBottom: 16,
+            fontWeight: 700,
+            color: '#202020'
+          }}>
+            100+ B2B Companies<br/>
+            trusted us to improve<br/>
+            <span style={{fontWeight: 700, color: '#202020'}}>their</span> <span style={{fontStyle: 'italic'}}>marketing</span>
+          </h1>
+        </div>
+        {/* Right Content */}
+        <div style={{flex: '1 1 40%', paddingLeft: '30px', display: 'flex', flexDirection: 'column', justifyContent: 'center', minWidth: 350}}>
+          <div style={{fontSize: 19, color: '#2d2d2d', marginBottom: 30}}>
+            More than 100 B2B companies worldwide trusted us to improve their marketing engine and marketing ROI.
+          </div>
+          <div>
+            <button style={{
+              padding: '10px 22px',
+              borderRadius: 10,
+              border: 'none',
+              background: '#f9f9f9',
+              color: '#1e1e1e',
+              fontWeight: '600',
+              fontSize: 18,
+              display: 'flex',
+              alignItems: 'center',
+              cursor: 'pointer',
+              boxShadow: '0 2px 6px rgba(36,36,36,0.08)'
+            }}>
+              Explore all results
+              <span style={{
+                marginLeft: 7,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                width: 28,
+                height: 28,
+                background: '#42F6A0',
+                borderRadius: 6
+              }}>
+                <svg width="16" height="16" fill="none" stroke="#000" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        {/* Floating background squares */}
+        <div style={{
+          position: 'absolute',
+          top: 32,
+          left: '56%',
+          zIndex: 0
+        }}>
+          <svg width="150" height="100" style={{display: 'block'}}>
+            <rect x="0" y="0" width="54" height="54" fill="#DFFEF2"/>
+            <rect x="58" y="0" width="28" height="28" fill="#DFFEF2"/>
+            <rect x="46" y="60" width="30" height="30" fill="#DFFEF2"/>
+          </svg>
+        </div>
+      </div>
+      {/* Carousel arrow buttons */}
+      <div style={{
+        position: 'absolute',
+        right: 40,
+        bottom: 540,
+        display: 'flex',
+        gap: '15px'
+      }}>
+        <button style={{
+          width: 44,
+          height: 44,
+          background: '#ededed',
+          borderRadius: 8,
+          border: 'none',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          marginRight: 6,
+          cursor: 'pointer'
+        }}>
+          <svg width="17" height="17" fill="none" stroke="#636363" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 12 12">
+            <path d="M8 2L4 6l4 4"/>
+          </svg>
+        </button>
+        <button style={{
+          width: 44,
+          height: 44,
+          background: '#222',
+          borderRadius: 8,
+          border: 'none',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          cursor: 'pointer'
+        }}>
+          <svg width="17" height="17" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 12 12">
+            <path d="M4 2l4 4-4 4"/>
+          </svg>
+        </button>
+      </div>
+
+    {/* Results Cards Section */}
+    <div style={{
+      display: 'flex',
+      gap: '22px',
+      margin: '80px auto 0 auto',
+      maxWidth: '1200px',
+      justifyContent: 'center',
+      alignItems: 'flex-start'
+    }}>
+      {/* Card 1 */}
+      <div style={{
+        background: '#fff',
+        borderRadius: '12px',
+        boxShadow: '0 1px 2.5px rgba(36,36,36,0.08)',
+        border: '1.5px solid #f2f2f2',
+        width: '380px',
+        minHeight: '200px',
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        overflow: 'hidden'
+      }}>
+        <div style={{padding: '32px 24px 14px 24px', minHeight: 90}}>
+          <img src="https://dummyimage.com/112x44/fff/000000&text=cpp" alt="cpp logo" style={{height: 44}}/>
+        </div>
+        <div style={{display:'flex'}}>
+          <div style={{
+            flex: 1,
+            background: '#f6f6f6',
+            padding: '18px 14px 14px 18px',
+            fontWeight: 700
+          }}>
+            <span style={{fontSize: 28}}>200%</span>
+            <div style={{
+              fontWeight: 400,
+              fontSize: 15,
+              marginTop: 8
+            }}>More inbound sales calls</div>
+          </div>
+          <div style={{
+            flex: 1,
+            background: '#f6f6f6',
+            padding: '18px 14px 14px 18px',
+            fontWeight: 700,
+            borderLeft: '2px solid #fff'
+          }}>
+            <span style={{fontSize: 28}}>53%</span>
+            <div style={{
+              fontWeight: 400,
+              fontSize: 15,
+              marginTop: 8
+            }}>More qualified pipeline</div>
+          </div>
+        </div>
+      </div>
+      {/* Card 2 */}
+      <div style={{
+        background: '#fff',
+        borderRadius: '12px',
+        boxShadow: '0 1px 2.5px rgba(36,36,36,0.08)',
+        border: '1.5px solid #f2f2f2',
+        width: '380px',
+        minHeight: '200px',
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        overflow: 'hidden'
+      }}>
+        <div style={{padding: '32px 24px 14px 24px', minHeight: 90}}>
+          <img src="https://dummyimage.com/134x36/fff/000000&text=bluebird" alt="bluebird logo" style={{height: 36}}/>
+        </div>
+        <div style={{display:'flex'}}>
+          <div style={{
+            flex: 1,
+            background: '#f6f6f6',
+            padding: '18px 14px 14px 18px',
+            fontWeight: 700
+          }}>
+            <span style={{fontSize: 28}}>60+</span>
+            <div style={{
+              fontWeight: 400,
+              fontSize: 15,
+              marginTop: 8
+            }}>Inbound Leads</div>
+          </div>
+          <div style={{
+            flex: 1,
+            background: '#f6f6f6',
+            padding: '18px 14px 14px 18px',
+            fontWeight: 700,
+            borderLeft: '2px solid #fff'
+          }}>
+            <span style={{fontSize: 28}}>66%</span>
+            <div style={{
+              fontWeight: 400,
+              fontSize: 15,
+              marginTop: 8
+            }}>Win rate</div>
+          </div>
+        </div>
+      </div>
+      {/* Card 3 */}
+      <div style={{
+        background: '#fff',
+        borderRadius: '12px',
+        boxShadow: '0 1px 2.5px rgba(36,36,36,0.08)',
+        border: '1.5px solid #f2f2f2',
+        width: '380px',
+        minHeight: '200px',
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        overflow: 'hidden'
+      }}>
+        <div style={{padding: '32px 24px 14px 24px', minHeight: 90}}>
+          <img src="https://dummyimage.com/122x24/fff/cccccc&text=FOCUS-ON" alt="focus-on logo" style={{height: 24}}/>
+        </div>
+        <div style={{display:'flex'}}>
+          <div style={{
+            flex: 1,
+            background: '#f6f6f6',
+            padding: '18px 14px 14px 18px',
+            fontWeight: 700
+          }}>
+            <span style={{fontSize: 28}}>12%</span>
+            <div style={{
+              fontWeight: 400,
+              fontSize: 15,
+              marginTop: 8
+            }}>More Leads</div>
+          </div>
+          <div style={{
+            flex: 1,
+            background: '#f6f6f6',
+            padding: '18px 14px 14px 18px',
+            fontWeight: 700,
+            borderLeft: '2px solid #fff'
+          }}>
+            <span style={{fontSize: 28}}>400%</span>
+            <div style={{
+              fontWeight: 400,
+              fontSize: 15,
+              marginTop: 8
+            }}>High-intent Downloads</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+
+
+
+</section>
+    </>
+
+    
+
+
+
   );
 }
 
